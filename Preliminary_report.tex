@@ -20,7 +20,7 @@
 \maketitle
 
 \begin{abstract}
-dont know if I will need this
+\lipsum[0.25-1]
 \end{abstract}
 
 \section{Introduction to Exoplanets}
@@ -60,17 +60,23 @@ Where $M_p$, $m_p$ and $F_p$ are the absolute magnitude, apparent magnitude\foot
  
 \subsection{Colour Magnitude Diagrams in Practise}
 \label{cmds2}
-We will start by taking the publicly available CMD plotting toolkit published by \cite{2020MNRAS.499..505D}. We will then adapt this to add new planets and wavelength bands which have been observed by JWST.
+We will start by taking the publicly available CMD plotting toolkit published by \cite{2020MNRAS.499..505D}. We will then adapt this to add new planets and wavelength bands which have been observed by JWST, an example of this can be seen in figure(\ref{fig:newCMD}). Once more planets and brown dwarfs are added we will attempt to model the population by fitting polynomials, such as the one seen in figure(\ref{fig:newCMD}) for field brown dwarfs (made by \cite{2020MNRAS.499..505D}), to the data, to attempt to reveal the underlying population.
 
 \section{Preliminary Results}
 \label{prelim}
-spectra and cmds with added planets
 
 \begin{figure}[!h]
     \centering
-    \includegraphics[width=0.5\textwidth]{emission spectra plots output/WASP_80_b.png}
+    \includegraphics[width=80mm]{emission spectra plots output/WASP_80_b.png}
     \caption{Example of a spectra: JWST observed spectra for the planet WASP-80-b. Data from \cite{Christiansen_2025}}
     \label{fig:wasp80spectra}
+\end{figure}
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=60mm]{CMDs/newplanetadded.png}
+    \caption{CMD with a newly observed irradiated brown dwarf, $ZTF\_J0038+20030b$, by JWST \cite{Fu_2026}. Plotted using a modified version of the toolkit from \cite{2020MNRAS.499..505D}}
+    \label{fig:newCMD}
 \end{figure}
 
 \section{Future Plans}
@@ -80,6 +86,8 @@ talk about what we hope to have done by the end
 \section{Conclusion}
 \label{conclusion}
 sum up everything
+
+\newpage
 
 \section{Bibliography}
 \bibliographystyle{agsm}
